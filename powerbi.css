@@ -4,16 +4,6 @@ html body,html body *{font-family:"Segoe UI","Segoe UI Web (West European)",-app
 html body{background:#f3f2f1;color:var(--ink);font-size:14px}
 html body *{backdrop-filter:none !important}
 
-/* верхняя панель */
-.topbar{position:sticky;background:#252423;border-bottom:0}
-.topbar-inner{width:100%;min-height:48px;padding:0 16px}
-.brand{color:#fff;font-size:14px;font-weight:600;gap:10px}
-.mark{width:28px;height:28px;border-radius:2px;background:#f2c811;color:#252423;font-size:12px;font-weight:700}
-.nav{gap:0}
-.nav a{position:relative;padding:0 14px;min-height:48px;display:inline-flex;align-items:center;border-radius:0;color:#c8c6c4;font-size:13px;font-weight:400}
-.nav a:hover{background:#3b3a39;color:#fff}
-.nav a.active{background:transparent;color:#fff;font-weight:600}
-.nav a.active::after{content:"";position:absolute;left:14px;right:14px;bottom:0;height:3px;background:#f2c811}
 
 /* страница */
 .page{width:auto;max-width:none;margin:0;padding:16px 24px 40px}
