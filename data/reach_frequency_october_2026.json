@@ -1849,5 +1849,11 @@
     "auditedImpressions": 94735444,
     "unmatchedPlacementImpressions": 179,
     "allImpressionsAssignedToAGroup": true
+  },
+  "peopleEstimate": {
+    "reach": 19304506.0,
+    "frequency": 4.907426483744262,
+    "marketplaceReach": 7776157,
+    "otherOnlyReach": 34585047
   }
 }

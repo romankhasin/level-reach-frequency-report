@@ -40,6 +40,14 @@
       <div class="metric"><div class="metric-label">Device ID coverage</div><div class="metric-value" id="coverage">—</div><div class="metric-note">Доля показов с идентификатором устройства</div></div>
     </section>
 
+    <section class="summary" aria-label="Оценка охвата в людях">
+      <div class="metric"><div class="metric-label">Охват в людях · оценка</div><div class="metric-value" id="peopleReach">—</div><div class="metric-note">Маркетплейсы 1:1, остальные площадки 3:1</div></div>
+      <div class="metric"><div class="metric-label">Частота на человека · оценка</div><div class="metric-value" id="peopleFrequency">—</div><div class="metric-note">Все показы / оценка числа людей</div></div>
+      <div class="metric"><div class="metric-label">Device ID на маркетплейсах</div><div class="metric-value" id="marketplaceReach">—</div><div class="metric-note">Включая ID, встречавшиеся на других площадках</div></div>
+      <div class="metric"><div class="metric-label">Device ID только на других площадках</div><div class="metric-value" id="otherOnlyReach">—</div><div class="metric-note">Три таких ID считаем за одного человека</div></div>
+    </section>
+    <div class="scope-note" id="peopleUnavailable" hidden>Для оценки за этот месяц нужна архивная выгрузка Device ID из Target Ads.</div>
+
     <section class="section">
       <div class="section-head"><div><h2>Проекты Level Group</h2><div class="scope-note">ЖК, Work Нижегородская, Регионы, Остатки, Левел Групп и Премиальные коллекции — каждый со своим дедуплицированным Total.</div></div><div class="object-tools"><input class="search" id="projectSearch" type="search" placeholder="Найти проект или кампанию" /></div></div>
       <div class="object-list" id="objects"></div>
@@ -82,6 +90,10 @@
   }
   async function load(periodKey=activePeriod){
     activePeriod=periodKey;
+    document.getElementById('peopleUnavailable').hidden=true;
+    for (const id of ['peopleReach','peopleFrequency','marketplaceReach','otherOnlyReach']) {
+      document.getElementById(id).textContent='—';
+    }
     const status=document.getElementById('status');
     status.classList.remove('error');
     status.textContent=`Загружаю: ${PERIODS[periodKey].label}…`;
@@ -90,6 +102,13 @@
       const res=await fetch(`${PERIODS[periodKey].url}?v=${Date.now()}`,{cache:'no-store'});
       if(!res.ok)throw new Error(`HTTP ${res.status}`);
       const data=await res.json();const total=data.total||{};
+      if (activePeriod !== periodKey) return;
+      const people=data.peopleEstimate;
+      document.getElementById('peopleUnavailable').hidden=Boolean(people);
+      document.getElementById('peopleReach').textContent=people ? fmt.format(Math.round(people.reach)) : '—';
+      document.getElementById('peopleFrequency').textContent=people ? freq(people.frequency) : '—';
+      document.getElementById('marketplaceReach').textContent=people ? fmt.format(people.marketplaceReach) : '—';
+      document.getElementById('otherOnlyReach').textContent=people ? fmt.format(people.otherOnlyReach) : '—';
       document.getElementById('period').textContent=`${PERIODS[periodKey].label} · ${data.period?.from||'—'} — ${data.period?.to||'—'}`;
       document.getElementById('totalReach').textContent=fmt.format(total.reach||0);document.getElementById('totalFrequency').textContent=freq(total.frequency);document.getElementById('totalImpressions').textContent=fmt.format(total.impressions||0);document.getElementById('coverage').textContent=total.deviceIdCoverage==null?'—':pct(total.deviceIdCoverage);
       objectRows=(data.byProject||[]).filter(r=>r.scope==='object'||r.scope==='brand');
