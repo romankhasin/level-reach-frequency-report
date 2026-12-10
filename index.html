@@ -30,7 +30,7 @@
     <div class="eyebrow">Target Ads · Reach / Frequency</div>
     <h1>Охваты и частота</h1>
     <p class="lead">Охват Level Group по уникальным Device ID: общий за период и по отдельным проектам. Для каждого проекта показаны свои охват, частота и показы.</p>
-    <div class="periods" role="group" aria-label="Период отчёта"><button class="period-button" type="button" data-period="july">Июль 2026</button><button class="period-button" type="button" data-period="august">Август 2026</button><button class="period-button" type="button" data-period="september">Сентябрь 2026</button><button class="period-button" type="button" data-period="october">Октябрь 2026</button><button class="period-button active" type="button" data-period="november">Ноябрь 2026</button></div>
+    <div class="periods" role="group" aria-label="Период отчёта"><button class="period-button" type="button" data-period="july">Июль 2026</button><button class="period-button" type="button" data-period="august">Август 2026</button><button class="period-button" type="button" data-period="september">Сентябрь 2026</button><button class="period-button" type="button" data-period="october">Октябрь 2026</button><button class="period-button" type="button" data-period="november">Ноябрь 2026</button><button class="period-button active" type="button" data-period="december">1–6 декабря 2026</button></div>
     <div class="period" id="period">Загрузка периода…</div>
 
     <section class="summary" aria-label="Итоги Level Group">
@@ -69,7 +69,8 @@
     august:{url:'./data/reach_frequency_august_2026.json',label:'Август 2026'},
     september:{url:'./data/reach_frequency_september_2026.json',label:'Сентябрь 2026'},
     october:{url:'./data/reach_frequency_october_2026.json',label:'Октябрь 2026'},
-    november:{url:'./data/reach_frequency_november_2026.json',label:'Ноябрь 2026'}
+    november:{url:'./data/reach_frequency_november_2026.json',label:'Ноябрь 2026'},
+    december:{url:'./data/reach_frequency_december_1_6_2026.json',label:'1–6 декабря 2026'}
   };
   const fmt=new Intl.NumberFormat('ru-RU');
   const pct=v=>`${(v*100).toFixed(1).replace('.',',')}%`;
@@ -78,7 +79,7 @@
   let objectRows=[];
   let otherRows=[];
   let placementRows=[];
-  let activePeriod='november';
+  let activePeriod='december';
   function objectCard(row){return `<div class="object" data-name="${esc(row.project).toLowerCase()}"><div class="object-name">${esc(row.project)}</div><div class="object-kpi"><span>Reach Total</span><strong>${fmt.format(row.reach||0)}</strong></div><div class="object-kpi frequency"><span>Frequency</span><strong>${freq(row.frequency)}</strong></div><div class="object-kpi impressions"><span>Показы</span><strong>${fmt.format(row.impressions||0)}</strong></div></div>`}
   function placementCard(row){return `<div class="placement-row"><span>${esc(row.placementName)}</span><span>${esc(row.source||'—')}</span><span>${esc(row.project)}</span><strong>${fmt.format(row.impressions||0)}</strong></div>`}
   function renderObjects(filter=''){

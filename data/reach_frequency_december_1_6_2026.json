@@ -1,0 +1,1559 @@
+{
+  "period": {
+    "from": "2026-12-01",
+    "to": "2026-12-06"
+  },
+  "projectId": 12787,
+  "method": "Target Ads Raw Data API v2; exact streaming Roaring Bitmap unions with bounded memory",
+  "important": "Reach is deduplicated independently for Total and each project. Do not sum project Reach rows.",
+  "channelClassificationVersion": "none-2026-08-19",
+  "projectClassificationVersion": "v2-2026-08-19",
+  "placementMetaCount": 1111,
+  "total": {
+    "label": "Level Group",
+    "impressions": 17019556,
+    "impressionsWithDevice": 17019556,
+    "reach": 10200107,
+    "frequency": 1.6686,
+    "deviceIdCoverage": 1.0
+  },
+  "byChannel": [],
+  "byProject": [
+    {
+      "project": "Level Войковская",
+      "scope": "object",
+      "impressions": 2680611,
+      "impressionsWithDevice": 2680611,
+      "reach": 1892865,
+      "frequency": 1.4162,
+      "byChannel": [],
+      "unclassified": null
+    },
+    {
+      "project": "Павелецкая Сити",
+      "scope": "object",
+      "impressions": 2650498,
+      "impressionsWithDevice": 2650498,
+      "reach": 1746602,
+      "frequency": 1.5175,
+      "byChannel": [],
+      "unclassified": null
+    },
+    {
+      "project": "Level Мичуринский",
+      "scope": "object",
+      "impressions": 2359124,
+      "impressionsWithDevice": 2359124,
+      "reach": 1354755,
+      "frequency": 1.7414,
+      "byChannel": [],
+      "unclassified": null
+    },
+    {
+      "project": "Level Селигерская",
+      "scope": "object",
+      "impressions": 1704262,
+      "impressionsWithDevice": 1704262,
+      "reach": 1205179,
+      "frequency": 1.4141,
+      "byChannel": [],
+      "unclassified": null
+    },
+    {
+      "project": "Level Лесной",
+      "scope": "object",
+      "impressions": 1560557,
+      "impressionsWithDevice": 1560557,
+      "reach": 1055547,
+      "frequency": 1.4784,
+      "byChannel": [],
+      "unclassified": null
+    },
+    {
+      "project": "Level Звенигородская",
+      "scope": "object",
+      "impressions": 1408113,
+      "impressionsWithDevice": 1408113,
+      "reach": 1022270,
+      "frequency": 1.3774,
+      "byChannel": [],
+      "unclassified": null
+    },
+    {
+      "project": "Work Нижегородская",
+      "scope": "object",
+      "impressions": 1244104,
+      "impressionsWithDevice": 1244104,
+      "reach": 1021840,
+      "frequency": 1.2175,
+      "byChannel": [],
+      "unclassified": null
+    },
+    {
+      "project": "Level Южнопортовая",
+      "scope": "object",
+      "impressions": 1088529,
+      "impressionsWithDevice": 1088529,
+      "reach": 900835,
+      "frequency": 1.2084,
+      "byChannel": [],
+      "unclassified": null
+    },
+    {
+      "project": "Level Воронцовская",
+      "scope": "object",
+      "impressions": 915678,
+      "impressionsWithDevice": 915678,
+      "reach": 436611,
+      "frequency": 2.0972,
+      "byChannel": [],
+      "unclassified": null
+    },
+    {
+      "project": "Level Свободы",
+      "scope": "object",
+      "impressions": 272241,
+      "impressionsWithDevice": 272241,
+      "reach": 214083,
+      "frequency": 1.2717,
+      "byChannel": [],
+      "unclassified": null
+    },
+    {
+      "project": "Level Волга",
+      "scope": "object",
+      "impressions": 199441,
+      "impressionsWithDevice": 199441,
+      "reach": 98458,
+      "frequency": 2.0256,
+      "byChannel": [],
+      "unclassified": null
+    },
+    {
+      "project": "Level Мечникова",
+      "scope": "object",
+      "impressions": 45387,
+      "impressionsWithDevice": 45387,
+      "reach": 24065,
+      "frequency": 1.886,
+      "byChannel": [],
+      "unclassified": null
+    },
+    {
+      "project": "Регионы",
+      "scope": "object",
+      "impressions": 1221,
+      "impressionsWithDevice": 1221,
+      "reach": 925,
+      "frequency": 1.32,
+      "byChannel": [],
+      "unclassified": null
+    },
+    {
+      "project": "Level Академическая",
+      "scope": "object",
+      "impressions": 826,
+      "impressionsWithDevice": 826,
+      "reach": 792,
+      "frequency": 1.0429,
+      "byChannel": [],
+      "unclassified": null
+    },
+    {
+      "project": "Level Саввинская",
+      "scope": "object",
+      "impressions": 131,
+      "impressionsWithDevice": 131,
+      "reach": 114,
+      "frequency": 1.1491,
+      "byChannel": [],
+      "unclassified": null
+    },
+    {
+      "project": "Остатки",
+      "scope": "brand",
+      "impressions": 584968,
+      "impressionsWithDevice": 584968,
+      "reach": 424547,
+      "frequency": 1.3779,
+      "byChannel": [],
+      "unclassified": null
+    },
+    {
+      "project": "Премиальные коллекции",
+      "scope": "brand",
+      "impressions": 283380,
+      "impressionsWithDevice": 283380,
+      "reach": 222497,
+      "frequency": 1.2736,
+      "byChannel": [],
+      "unclassified": null
+    },
+    {
+      "project": "Левел Групп",
+      "scope": "brand",
+      "impressions": 1,
+      "impressionsWithDevice": 1,
+      "reach": 1,
+      "frequency": 1.0,
+      "byChannel": [],
+      "unclassified": null
+    },
+    {
+      "project": "Прочее · promopages",
+      "scope": "unassigned",
+      "impressions": 19079,
+      "impressionsWithDevice": 19079,
+      "reach": 17135,
+      "frequency": 1.1135,
+      "byChannel": [],
+      "unclassified": null
+    },
+    {
+      "project": "Прочее · Дзен",
+      "scope": "unassigned",
+      "impressions": 1371,
+      "impressionsWithDevice": 1371,
+      "reach": 1362,
+      "frequency": 1.0066,
+      "byChannel": [],
+      "unclassified": null
+    },
+    {
+      "project": "Прочее · ПромоСтраницы",
+      "scope": "unassigned",
+      "impressions": 20,
+      "impressionsWithDevice": 20,
+      "reach": 16,
+      "frequency": 1.25,
+      "byChannel": [],
+      "unclassified": null
+    },
+    {
+      "project": "Прочее · yandex Go",
+      "scope": "unassigned",
+      "impressions": 12,
+      "impressionsWithDevice": 12,
+      "reach": 7,
+      "frequency": 1.7143,
+      "byChannel": [],
+      "unclassified": null
+    },
+    {
+      "project": "Прочее · lg_promopages_msk_article_none_none_ostatki_none_cont",
+      "scope": "unassigned",
+      "impressions": 1,
+      "impressionsWithDevice": 1,
+      "reach": 1,
+      "frequency": 1.0,
+      "byChannel": [],
+      "unclassified": null
+    },
+    {
+      "project": "Прочее · UrbanAds (Yandex Go)",
+      "scope": "unassigned",
+      "impressions": 1,
+      "impressionsWithDevice": 1,
+      "reach": 1,
+      "frequency": 1.0,
+      "byChannel": [],
+      "unclassified": null
+    }
+  ],
+  "unclassified": null,
+  "unknownPlacementImpressions": 0,
+  "jobs": [
+    {
+      "from": "2026-12-01",
+      "to": "2026-12-04",
+      "jobId": "CjuJWspsHRmoVrq5wXiVG",
+      "rows": 11263498,
+      "rowsWithDevice": 11263498
+    },
+    {
+      "from": "2026-12-05",
+      "to": "2026-12-06",
+      "jobId": "9vQE58yffQmTNzKxstsmx",
+      "rows": 5756058,
+      "rowsWithDevice": 5756058
+    }
+  ],
+  "byPlacement": [
+    {
+      "placementId": "45834",
+      "placementName": "Мичуринский // Yandex Video // декабрь 2026",
+      "source": "YandexMI",
+      "project": "Level Мичуринский",
+      "scope": "object",
+      "impressions": 991138
+    },
+    {
+      "placementId": "45846",
+      "placementName": "Селигерская // market yandex // декабрь 2026",
+      "source": "UrbanAds",
+      "project": "Level Селигерская",
+      "scope": "object",
+      "impressions": 766570
+    },
+    {
+      "placementId": "45824",
+      "placementName": "Войковская // Yandex_Go // декабрь 2026",
+      "source": "UrbanAds",
+      "project": "Level Войковская",
+      "scope": "object",
+      "impressions": 713347
+    },
+    {
+      "placementId": "45845",
+      "placementName": "Павелецкая сити // Yandex Media (banner) // декабрь 2026",
+      "source": "YandexMI",
+      "project": "Павелецкая Сити",
+      "scope": "object",
+      "impressions": 705222
+    },
+    {
+      "placementId": "45841",
+      "placementName": "Павелецкая сити // Yandex_Go // декабрь 2026",
+      "source": "UrbanAds",
+      "project": "Павелецкая Сити",
+      "scope": "object",
+      "impressions": 703776
+    },
+    {
+      "placementId": "45825",
+      "placementName": "Войковская // Ozon (медийка) // декабрь 2026",
+      "source": "Ozon",
+      "project": "Level Войковская",
+      "scope": "object",
+      "impressions": 587039
+    },
+    {
+      "placementId": "45823",
+      "placementName": "Лесной // MTS // декабрь 2026",
+      "source": "МТС",
+      "project": "Level Лесной",
+      "scope": "object",
+      "impressions": 563283
+    },
+    {
+      "placementId": "45836",
+      "placementName": "Звенигородская // market yandex // декабрь 2026",
+      "source": "UrbanAds",
+      "project": "Level Звенигородская",
+      "scope": "object",
+      "impressions": 529314
+    },
+    {
+      "placementId": "45832",
+      "placementName": "Мичуринский // market yandex // декабрь 2026",
+      "source": "UrbanAds",
+      "project": "Level Мичуринский",
+      "scope": "object",
+      "impressions": 522385
+    },
+    {
+      "placementId": "45848",
+      "placementName": "Селигерская // Ozon (медийка) // декабрь 2026",
+      "source": "Ozon",
+      "project": "Level Селигерская",
+      "scope": "object",
+      "impressions": 475566
+    },
+    {
+      "placementId": "45851",
+      "placementName": "Воронцовская // MTS // декабрь 2026",
+      "source": "МТС",
+      "project": "Level Воронцовская",
+      "scope": "object",
+      "impressions": 461637
+    },
+    {
+      "placementId": "45847",
+      "placementName": "Селигерская // MTS // декабрь 2026",
+      "source": "МТС",
+      "project": "Level Селигерская",
+      "scope": "object",
+      "impressions": 461093
+    },
+    {
+      "placementId": "45852",
+      "placementName": "Нижегородская w // market yandex // декабрь 2026",
+      "source": "UrbanAds",
+      "project": "Work Нижегородская",
+      "scope": "object",
+      "impressions": 418644
+    },
+    {
+      "placementId": "45860",
+      "placementName": "Войковская // Перекресток // декабрь 2026",
+      "source": "Перекресток",
+      "project": "Level Войковская",
+      "scope": "object",
+      "impressions": 414239
+    },
+    {
+      "placementId": "45853",
+      "placementName": "Нижегородская w // Ozon (медийка) // декабрь 2026",
+      "source": "Ozon",
+      "project": "Work Нижегородская",
+      "scope": "object",
+      "impressions": 408650
+    },
+    {
+      "placementId": "45857",
+      "placementName": "Остатки // Ozon (медийка) // декабрь 2026",
+      "source": "Ozon",
+      "project": "Остатки",
+      "scope": "brand",
+      "impressions": 396077
+    },
+    {
+      "placementId": "45837",
+      "placementName": "Звенигородская // Yandex Video // декабрь 2026",
+      "source": "YandexMI",
+      "project": "Level Звенигородская",
+      "scope": "object",
+      "impressions": 393586
+    },
+    {
+      "placementId": "45859",
+      "placementName": "Лесной // Пятерочка // декабрь 2026",
+      "source": "Пятерочка",
+      "project": "Level Лесной",
+      "scope": "object",
+      "impressions": 361890
+    },
+    {
+      "placementId": "45828",
+      "placementName": "Войковская // MTS // декабрь 2026",
+      "source": "МТС",
+      "project": "Level Войковская",
+      "scope": "object",
+      "impressions": 345694
+    },
+    {
+      "placementId": "45843",
+      "placementName": "Павелецкая сити // MTS // декабрь 2026",
+      "source": "МТС",
+      "project": "Павелецкая Сити",
+      "scope": "object",
+      "impressions": 344640
+    },
+    {
+      "placementId": "45819",
+      "placementName": "Южнопортовая // market yandex // декабрь 2026",
+      "source": "UrbanAds",
+      "project": "Level Южнопортовая",
+      "scope": "object",
+      "impressions": 339167
+    },
+    {
+      "placementId": "45854",
+      "placementName": "Нижегородская w // Mediasniper // декабрь 2026",
+      "source": "Mediasniper",
+      "project": "Work Нижегородская",
+      "scope": "object",
+      "impressions": 330976
+    },
+    {
+      "placementId": "45833",
+      "placementName": "Мичуринский // Yandex Media (banner) // декабрь 2026",
+      "source": "YandexMI",
+      "project": "Level Мичуринский",
+      "scope": "object",
+      "impressions": 328413
+    },
+    {
+      "placementId": "45925",
+      "placementName": "Лесной // Yandex Video // декабрь 2026",
+      "source": "YandexMI",
+      "project": "Level Лесной",
+      "scope": "object",
+      "impressions": 316840
+    },
+    {
+      "placementId": "45867",
+      "placementName": "Павелецкая сити // q.bid // декабрь 2026",
+      "source": "qbid",
+      "project": "Павелецкая Сити",
+      "scope": "object",
+      "impressions": 310175
+    },
+    {
+      "placementId": "46079",
+      "placementName": "Южнопортовая // streaming // декабрь 2026",
+      "source": "streamingads",
+      "project": "Level Южнопортовая",
+      "scope": "object",
+      "impressions": 303765
+    },
+    {
+      "placementId": "45864",
+      "placementName": "Мичуринский // Megafon // декабрь 2026",
+      "source": "Мегафон",
+      "project": "Level Мичуринский",
+      "scope": "object",
+      "impressions": 291202
+    },
+    {
+      "placementId": "45856",
+      "placementName": "Премиум // voxexchange // декабрь 2026",
+      "source": "VOX (LEVEL_MEDIA)",
+      "project": "Премиальные коллекции",
+      "scope": "brand",
+      "impressions": 283367
+    },
+    {
+      "placementId": "45849",
+      "placementName": "Воронцовская // Yandex Video // декабрь 2026",
+      "source": "YandexMI",
+      "project": "Level Воронцовская",
+      "scope": "object",
+      "impressions": 248491
+    },
+    {
+      "placementId": "45842",
+      "placementName": "Павелецкая сити // Ozon (медийка) // декабрь 2026",
+      "source": "Ozon",
+      "project": "Павелецкая Сити",
+      "scope": "object",
+      "impressions": 245085
+    },
+    {
+      "placementId": "45855",
+      "placementName": "Свободы // Avito Медийка // декабрь 2026",
+      "source": "Avito",
+      "project": "Level Свободы",
+      "scope": "object",
+      "impressions": 226761
+    },
+    {
+      "placementId": "46080",
+      "placementName": "Мичуринский // streaming // декабрь 2026",
+      "source": "streamingads",
+      "project": "Level Мичуринский",
+      "scope": "object",
+      "impressions": 224888
+    },
+    {
+      "placementId": "46081",
+      "placementName": "Лесной // streaming // декабрь 2026",
+      "source": "streamingads",
+      "project": "Level Лесной",
+      "scope": "object",
+      "impressions": 221187
+    },
+    {
+      "placementId": "46082",
+      "placementName": "Войковская // streaming // декабрь 2026",
+      "source": "streamingads",
+      "project": "Level Войковская",
+      "scope": "object",
+      "impressions": 215453
+    },
+    {
+      "placementId": "45858",
+      "placementName": "Остатки // Digital Alliance // декабрь 2026",
+      "source": "Digital Alliance",
+      "project": "Остатки",
+      "scope": "brand",
+      "impressions": 188656
+    },
+    {
+      "placementId": "45821",
+      "placementName": "Южнопортовая // Digital Alliance // декабрь 2026",
+      "source": "Digital Alliance",
+      "project": "Level Южнопортовая",
+      "scope": "object",
+      "impressions": 188362
+    },
+    {
+      "placementId": "45865",
+      "placementName": "Звенигородская // Interpool // декабрь 2026",
+      "source": "Interpool",
+      "project": "Level Звенигородская",
+      "scope": "object",
+      "impressions": 184378
+    },
+    {
+      "placementId": "45826",
+      "placementName": "Войковская // Yandex Video // декабрь 2026",
+      "source": "YandexMI",
+      "project": "Level Войковская",
+      "scope": "object",
+      "impressions": 172047
+    },
+    {
+      "placementId": "45850",
+      "placementName": "Воронцовская // Yandex Media (banner) // декабрь 2026",
+      "source": "YandexMI",
+      "project": "Level Воронцовская",
+      "scope": "object",
+      "impressions": 166977
+    },
+    {
+      "placementId": "45835",
+      "placementName": "Звенигородская // Ozon (медийка) // декабрь 2026",
+      "source": "Ozon",
+      "project": "Level Звенигородская",
+      "scope": "object",
+      "impressions": 162972
+    },
+    {
+      "placementId": "45844",
+      "placementName": "Павелецкая сити // Yandex Video // декабрь 2026",
+      "source": "YandexMI",
+      "project": "Павелецкая Сити",
+      "scope": "object",
+      "impressions": 143902
+    },
+    {
+      "placementId": "45820",
+      "placementName": "Южнопортовая // Avito Медийка // декабрь 2026",
+      "source": "Avito",
+      "project": "Level Южнопортовая",
+      "scope": "object",
+      "impressions": 120619
+    },
+    {
+      "placementId": "45829",
+      "placementName": "Волга // Ozon (медийка) // декабрь 2026",
+      "source": "Ozon",
+      "project": "Level Волга",
+      "scope": "object",
+      "impressions": 112633
+    },
+    {
+      "placementId": "43693",
+      "placementName": "Звенигородская // Yandex_Go // ноябрь 2026",
+      "source": "UrbanAds",
+      "project": "Level Звенигородская",
+      "scope": "object",
+      "impressions": 102393
+    },
+    {
+      "placementId": "45926",
+      "placementName": "Лесной // Yandex Media (banner) // декабрь 2026",
+      "source": "YandexMI",
+      "project": "Level Лесной",
+      "scope": "object",
+      "impressions": 97275
+    },
+    {
+      "placementId": "45830",
+      "placementName": "Волга // Yandex_Go // декабрь 2026",
+      "source": "UrbanAds",
+      "project": "Level Волга",
+      "scope": "object",
+      "impressions": 86808
+    },
+    {
+      "placementId": "43697",
+      "placementName": "Павелецкая сити // Yandex_Go // ноябрь 2026",
+      "source": "UrbanAds",
+      "project": "Павелецкая Сити",
+      "scope": "object",
+      "impressions": 81582
+    },
+    {
+      "placementId": "45827",
+      "placementName": "Войковская // Yandex Media (banner) // декабрь 2026",
+      "source": "YandexMI",
+      "project": "Level Войковская",
+      "scope": "object",
+      "impressions": 76626
+    },
+    {
+      "placementId": "45385",
+      "placementName": "Павелецкая сити // sportbox // декабрь 2026",
+      "source": "sportbox",
+      "project": "Павелецкая Сити",
+      "scope": "object",
+      "impressions": 69012
+    },
+    {
+      "placementId": "45384",
+      "placementName": "Южнопортовая // sportbox // декабрь 2026",
+      "source": "sportbox",
+      "project": "Level Южнопортовая",
+      "scope": "object",
+      "impressions": 68936
+    },
+    {
+      "placementId": "45383",
+      "placementName": "Войковская // sportbox // декабрь 2026",
+      "source": "sportbox",
+      "project": "Level Войковская",
+      "scope": "object",
+      "impressions": 68701
+    },
+    {
+      "placementId": "43686",
+      "placementName": "Войковская // Yandex_Go // ноябрь 2026",
+      "source": "UrbanAds",
+      "project": "Level Войковская",
+      "scope": "object",
+      "impressions": 61389
+    },
+    {
+      "placementId": "45870",
+      "placementName": "Нижегородская w // Native Rent // декабрь 2026",
+      "source": "Native Rent",
+      "project": "Work Нижегородская",
+      "scope": "object",
+      "impressions": 61162
+    },
+    {
+      "placementId": "43682",
+      "placementName": "Южнопортовая // Yandex_Go // ноябрь 2026",
+      "source": "UrbanAds",
+      "project": "Level Южнопортовая",
+      "scope": "object",
+      "impressions": 44467
+    },
+    {
+      "placementId": "43701",
+      "placementName": "Мечникова // Yandex_Go // ноябрь 2026",
+      "source": "UrbanAds",
+      "project": "Level Мечникова",
+      "scope": "object",
+      "impressions": 43608
+    },
+    {
+      "placementId": "45868",
+      "placementName": "Воронцовская // Bfm // декабрь 2026",
+      "source": "BFM",
+      "project": "Level Воронцовская",
+      "scope": "object",
+      "impressions": 38507
+    },
+    {
+      "placementId": "45875",
+      "placementName": "Свободы // Bfm // декабрь 2026",
+      "source": "BFM",
+      "project": "Level Свободы",
+      "scope": "object",
+      "impressions": 33557
+    },
+    {
+      "placementId": "45872",
+      "placementName": "Нижегородская w // Ведомости // декабрь 2026",
+      "source": "Ведомости",
+      "project": "Work Нижегородская",
+      "scope": "object",
+      "impressions": 24438
+    },
+    {
+      "placementId": "42152",
+      "placementName": "Павелецкая сити // Netmonet // октябрь 2026",
+      "source": "Netmonet.co",
+      "project": "Павелецкая Сити",
+      "scope": "object",
+      "impressions": 22866
+    },
+    {
+      "placementId": "45380",
+      "placementName": "Войковская // matchtv // декабрь 2026",
+      "source": "matchtv",
+      "project": "Level Войковская",
+      "scope": "object",
+      "impressions": 21712
+    },
+    {
+      "placementId": "45382",
+      "placementName": "Павелецкая сити // matchtv // декабрь 2026",
+      "source": "matchtv",
+      "project": "Павелецкая Сити",
+      "scope": "object",
+      "impressions": 21541
+    },
+    {
+      "placementId": "45381",
+      "placementName": "Южнопортовая // matchtv // декабрь 2026",
+      "source": "matchtv",
+      "project": "Level Южнопортовая",
+      "scope": "object",
+      "impressions": 21510
+    },
+    {
+      "placementId": "30276",
+      "placementName": "promopages // Май 2026_",
+      "source": "YandexMI",
+      "project": "Прочее · promopages",
+      "scope": "unassigned",
+      "impressions": 19079
+    },
+    {
+      "placementId": "45840",
+      "placementName": "Звенигородская 2 // Yandex Video // декабрь 2026",
+      "source": "YandexMI",
+      "project": "Level Звенигородская",
+      "scope": "object",
+      "impressions": 16199
+    },
+    {
+      "placementId": "45838",
+      "placementName": "Звенигородская 2 // Ozon (медийка) // декабрь 2026",
+      "source": "Ozon",
+      "project": "Level Звенигородская",
+      "scope": "object",
+      "impressions": 14986
+    },
+    {
+      "placementId": "45873",
+      "placementName": "Свободы // Forbes // декабрь 2026",
+      "source": "Forbes",
+      "project": "Level Свободы",
+      "scope": "object",
+      "impressions": 8023
+    },
+    {
+      "placementId": "43727",
+      "placementName": "Свободы // CRE // ноябрь 2026",
+      "source": "CRE",
+      "project": "Level Свободы",
+      "scope": "object",
+      "impressions": 3826
+    },
+    {
+      "placementId": "19490",
+      "placementName": "Звенигородская / Видео / Яндекс / Январь 2026",
+      "source": "Yandex",
+      "project": "Level Звенигородская",
+      "scope": "object",
+      "impressions": 2134
+    },
+    {
+      "placementId": "42081",
+      "placementName": "Звенигородская // Yandex_Go // октябрь 2026",
+      "source": "UrbanAds",
+      "project": "Level Звенигородская",
+      "scope": "object",
+      "impressions": 1691
+    },
+    {
+      "placementId": "42640",
+      "placementName": "Войковская // Yandex_Go // октябрь 2026",
+      "source": "UrbanAds",
+      "project": "Level Войковская",
+      "scope": "object",
+      "impressions": 1659
+    },
+    {
+      "placementId": "42102",
+      "placementName": "Павелецкая сити // Yandex_Go // октябрь 2026",
+      "source": "UrbanAds",
+      "project": "Павелецкая Сити",
+      "scope": "object",
+      "impressions": 1417
+    },
+    {
+      "placementId": "17504",
+      "placementName": "Дзен // ЛГ // Декабрь 2025",
+      "source": "Dzen",
+      "project": "Прочее · Дзен",
+      "scope": "unassigned",
+      "impressions": 1371
+    },
+    {
+      "placementId": "44374",
+      "placementName": "Войковская // Video yandex // ноябрь 2026",
+      "source": "YandexMI",
+      "project": "Level Войковская",
+      "scope": "object",
+      "impressions": 1354
+    },
+    {
+      "placementId": "42076",
+      "placementName": "Южнопортовая // Yandex_Go // октябрь 2026",
+      "source": "UrbanAds",
+      "project": "Level Южнопортовая",
+      "scope": "object",
+      "impressions": 1164
+    },
+    {
+      "placementId": "43705",
+      "placementName": "Селигерская // Ozon // ноябрь 2026",
+      "source": "Ozon",
+      "project": "Level Селигерская",
+      "scope": "object",
+      "impressions": 930
+    },
+    {
+      "placementId": "42086",
+      "placementName": "Мечникова // Yandex_Go // октябрь 2026",
+      "source": "UrbanAds",
+      "project": "Level Мечникова",
+      "scope": "object",
+      "impressions": 914
+    },
+    {
+      "placementId": "43699",
+      "placementName": "Павелецкая сити // Media yandex // ноябрь 2026",
+      "source": "YandexMI",
+      "project": "Павелецкая Сити",
+      "scope": "object",
+      "impressions": 740
+    },
+    {
+      "placementId": "43707",
+      "placementName": "Академическая // Video yandex // ноябрь 2026",
+      "source": "YandexMI",
+      "project": "Level Академическая",
+      "scope": "object",
+      "impressions": 684
+    },
+    {
+      "placementId": "44375",
+      "placementName": "Войковская // Media yandex // ноябрь 2026",
+      "source": "YandexMI",
+      "project": "Level Войковская",
+      "scope": "object",
+      "impressions": 528
+    },
+    {
+      "placementId": "42107",
+      "placementName": "Южнопортовая регионы // Yandex_Go // октябрь 2026",
+      "source": "UrbanAds",
+      "project": "Регионы",
+      "scope": "object",
+      "impressions": 521
+    },
+    {
+      "placementId": "43691",
+      "placementName": "Мичуринский // Video yandex // ноябрь 2026",
+      "source": "YandexMI",
+      "project": "Level Мичуринский",
+      "scope": "object",
+      "impressions": 416
+    },
+    {
+      "placementId": "43688",
+      "placementName": "Мичуринский // Ozon // ноябрь 2026",
+      "source": "Ozon",
+      "project": "Level Мичуринский",
+      "scope": "object",
+      "impressions": 405
+    },
+    {
+      "placementId": "43703",
+      "placementName": "Мечникова // Video yandex // ноябрь 2026",
+      "source": "YandexMI",
+      "project": "Level Мечникова",
+      "scope": "object",
+      "impressions": 377
+    },
+    {
+      "placementId": "43683",
+      "placementName": "Южнопортовая // Ozon // ноябрь 2026",
+      "source": "Ozon",
+      "project": "Level Южнопортовая",
+      "scope": "object",
+      "impressions": 357
+    },
+    {
+      "placementId": "40115",
+      "placementName": "Павелецкая сити // Yandex_Go // сентябрь 2026",
+      "source": "UrbanAds",
+      "project": "Павелецкая Сити",
+      "scope": "object",
+      "impressions": 338
+    },
+    {
+      "placementId": "37429",
+      "placementName": "Войковская // Yandex_Go // август 2026",
+      "source": "UrbanAds",
+      "project": "Level Войковская",
+      "scope": "object",
+      "impressions": 333
+    },
+    {
+      "placementId": "42108",
+      "placementName": "Мичуринский регионы // Yandex_Go // октябрь 2026",
+      "source": "UrbanAds",
+      "project": "Регионы",
+      "scope": "object",
+      "impressions": 326
+    },
+    {
+      "placementId": "37467",
+      "placementName": "Зонтик регионы // Yandex_Go // август 2026",
+      "source": "UrbanAds",
+      "project": "Регионы",
+      "scope": "object",
+      "impressions": 225
+    },
+    {
+      "placementId": "43702",
+      "placementName": "Мечникова // Media yandex // ноябрь 2026",
+      "source": "YandexMI",
+      "project": "Level Мечникова",
+      "scope": "object",
+      "impressions": 217
+    },
+    {
+      "placementId": "43692",
+      "placementName": "Звенигородская // Ozon // ноябрь 2026",
+      "source": "Ozon",
+      "project": "Level Звенигородская",
+      "scope": "object",
+      "impressions": 199
+    },
+    {
+      "placementId": "40099",
+      "placementName": "Мечникова // Yandex_Go // сентябрь 2026",
+      "source": "UrbanAds",
+      "project": "Level Мечникова",
+      "scope": "object",
+      "impressions": 186
+    },
+    {
+      "placementId": "43687",
+      "placementName": "Войковская // Ozon // ноябрь 2026",
+      "source": "Ozon",
+      "project": "Level Войковская",
+      "scope": "object",
+      "impressions": 170
+    },
+    {
+      "placementId": "43690",
+      "placementName": "Мичуринский // Media yandex // ноябрь 2026",
+      "source": "YandexMI",
+      "project": "Level Мичуринский",
+      "scope": "object",
+      "impressions": 170
+    },
+    {
+      "placementId": "43715",
+      "placementName": "Остатки // Ozon // ноябрь 2026",
+      "source": "Ozon",
+      "project": "Остатки",
+      "scope": "brand",
+      "impressions": 157
+    },
+    {
+      "placementId": "44377",
+      "placementName": "Звенигородская // market yandex // ноябрь 2026",
+      "source": "UrbanAds",
+      "project": "Level Звенигородская",
+      "scope": "object",
+      "impressions": 148
+    },
+    {
+      "placementId": "43709",
+      "placementName": "Нижегородская w // market yandex // ноябрь 2026",
+      "source": "UrbanAds",
+      "project": "Work Нижегородская",
+      "scope": "object",
+      "impressions": 145
+    },
+    {
+      "placementId": "43706",
+      "placementName": "Академическая // Media yandex // ноябрь 2026",
+      "source": "YandexMI",
+      "project": "Level Академическая",
+      "scope": "object",
+      "impressions": 142
+    },
+    {
+      "placementId": "37433",
+      "placementName": "Павелецкая сити // Yandex_Go // август 2026",
+      "source": "UrbanAds",
+      "project": "Павелецкая Сити",
+      "scope": "object",
+      "impressions": 128
+    },
+    {
+      "placementId": "43805",
+      "placementName": "Войковская // hhru // ноябрь 2026",
+      "source": "hhru",
+      "project": "Level Войковская",
+      "scope": "object",
+      "impressions": 115
+    },
+    {
+      "placementId": "35809",
+      "placementName": "Войковская // Yandex_Go // июль 2026",
+      "source": "UrbanAds",
+      "project": "Level Войковская",
+      "scope": "object",
+      "impressions": 114
+    },
+    {
+      "placementId": "43704",
+      "placementName": "Селигерская // market yandex // ноябрь 2026",
+      "source": "UrbanAds",
+      "project": "Level Селигерская",
+      "scope": "object",
+      "impressions": 103
+    },
+    {
+      "placementId": "37439",
+      "placementName": "Саввинская 17 // Yandex_Go // август 2026",
+      "source": "UrbanAds",
+      "project": "Level Саввинская",
+      "scope": "object",
+      "impressions": 102
+    },
+    {
+      "placementId": "37402",
+      "placementName": "Южнопортовая // Yandex_Go // август 2026",
+      "source": "UrbanAds",
+      "project": "Level Южнопортовая",
+      "scope": "object",
+      "impressions": 85
+    },
+    {
+      "placementId": "43685",
+      "placementName": "Лесной // Video yandex // ноябрь 2026",
+      "source": "YandexMI",
+      "project": "Level Лесной",
+      "scope": "object",
+      "impressions": 82
+    },
+    {
+      "placementId": "43689",
+      "placementName": "Мичуринский // market yandex // ноябрь 2026",
+      "source": "UrbanAds",
+      "project": "Level Мичуринский",
+      "scope": "object",
+      "impressions": 78
+    },
+    {
+      "placementId": "35828",
+      "placementName": "Зонтик регионы // Yandex_Go // июль 2026",
+      "source": "UrbanAds",
+      "project": "Регионы",
+      "scope": "object",
+      "impressions": 70
+    },
+    {
+      "placementId": "43710",
+      "placementName": "Нижегородская w // Ozon // ноябрь 2026",
+      "source": "Ozon",
+      "project": "Work Нижегородская",
+      "scope": "object",
+      "impressions": 70
+    },
+    {
+      "placementId": "42636",
+      "placementName": "Зонтик регионы // Yandex_Go // октябрь 2026",
+      "source": "UrbanAds",
+      "project": "Регионы",
+      "scope": "object",
+      "impressions": 66
+    },
+    {
+      "placementId": "43708",
+      "placementName": "Воронцовская // Video yandex // ноябрь 2026",
+      "source": "YandexMI",
+      "project": "Level Воронцовская",
+      "scope": "object",
+      "impressions": 65
+    },
+    {
+      "placementId": "43717",
+      "placementName": "Остатки // Video yandex // ноябрь 2026",
+      "source": "YandexMI",
+      "project": "Остатки",
+      "scope": "brand",
+      "impressions": 61
+    },
+    {
+      "placementId": "43694",
+      "placementName": "Звенигородская // Video yandex // ноябрь 2026",
+      "source": "YandexMI",
+      "project": "Level Звенигородская",
+      "scope": "object",
+      "impressions": 56
+    },
+    {
+      "placementId": "37443",
+      "placementName": "Мечникова // Yandex_Go // август 2026",
+      "source": "UrbanAds",
+      "project": "Level Мечникова",
+      "scope": "object",
+      "impressions": 55
+    },
+    {
+      "placementId": "43684",
+      "placementName": "Южнопортовая // Avito Медийка // ноябрь 2026",
+      "source": "Avito",
+      "project": "Level Южнопортовая",
+      "scope": "object",
+      "impressions": 53
+    },
+    {
+      "placementId": "35813",
+      "placementName": "Павелецкая сити // Yandex_Go // июль 2026",
+      "source": "UrbanAds",
+      "project": "Павелецкая Сити",
+      "scope": "object",
+      "impressions": 42
+    },
+    {
+      "placementId": "35772",
+      "placementName": "Южнопортовая // Yandex_Go // июль 2026",
+      "source": "UrbanAds",
+      "project": "Level Южнопортовая",
+      "scope": "object",
+      "impressions": 35
+    },
+    {
+      "placementId": "44376",
+      "placementName": "Войковская // MTS // ноябрь 2026",
+      "source": "МТС",
+      "project": "Level Войковская",
+      "scope": "object",
+      "impressions": 34
+    },
+    {
+      "placementId": "43635",
+      "placementName": "Свободы // Avito Медийка // ноябрь 2026",
+      "source": "Avito",
+      "project": "Level Свободы",
+      "scope": "object",
+      "impressions": 33
+    },
+    {
+      "placementId": "40088",
+      "placementName": "Войковская // Yandex_Go // сентябрь 2026",
+      "source": "UrbanAds",
+      "project": "Level Войковская",
+      "scope": "object",
+      "impressions": 31
+    },
+    {
+      "placementId": "36685",
+      "placementName": "Саввинская 27 // Yandex_Go // июль 2026",
+      "source": "UrbanAds",
+      "project": "Level Саввинская",
+      "scope": "object",
+      "impressions": 29
+    },
+    {
+      "placementId": "44378",
+      "placementName": "Звенигородская // First data // ноябрь 2026",
+      "source": "First Data",
+      "project": "Level Звенигородская",
+      "scope": "object",
+      "impressions": 29
+    },
+    {
+      "placementId": "35782",
+      "placementName": "Мечникова // Yandex_Go // июль 2026",
+      "source": "UrbanAds",
+      "project": "Level Мечникова",
+      "scope": "object",
+      "impressions": 25
+    },
+    {
+      "placementId": "35803",
+      "placementName": "Звенигородская // market yandex // июль 2026",
+      "source": "UrbanAds",
+      "project": "Level Звенигородская",
+      "scope": "object",
+      "impressions": 25
+    },
+    {
+      "placementId": "44294",
+      "placementName": "Войковская // streamingads // ноябрь 2026",
+      "source": "streamingads",
+      "project": "Level Войковская",
+      "scope": "object",
+      "impressions": 25
+    },
+    {
+      "placementId": "45874",
+      "placementName": "Свободы // Kommersant.ru // декабрь 2026",
+      "source": "Коммерсантъ",
+      "project": "Level Свободы",
+      "scope": "object",
+      "impressions": 25
+    },
+    {
+      "placementId": "17503",
+      "placementName": "ПромоСтраницы // ЛГ",
+      "source": "ПромоСтраницы",
+      "project": "Прочее · ПромоСтраницы",
+      "scope": "unassigned",
+      "impressions": 20
+    },
+    {
+      "placementId": "43921",
+      "placementName": "Свободы // Kommersant.ru // ноябрь 2026",
+      "source": "Коммерсантъ",
+      "project": "Level Свободы",
+      "scope": "object",
+      "impressions": 16
+    },
+    {
+      "placementId": "21275",
+      "placementName": "Мичуринский / ПромоСтраницы",
+      "source": "ПромоСтраницы",
+      "project": "Level Мичуринский",
+      "scope": "object",
+      "impressions": 15
+    },
+    {
+      "placementId": "43716",
+      "placementName": "Остатки // Media yandex // ноябрь 2026",
+      "source": "YandexMI",
+      "project": "Остатки",
+      "scope": "brand",
+      "impressions": 14
+    },
+    {
+      "placementId": "43700",
+      "placementName": "Павелецкая сити // MTS // ноябрь 2026",
+      "source": "МТС",
+      "project": "Павелецкая Сити",
+      "scope": "object",
+      "impressions": 13
+    },
+    {
+      "placementId": "30281",
+      "placementName": "yandex Go // Май 2026_",
+      "source": "UrbanAds",
+      "project": "Прочее · yandex Go",
+      "scope": "unassigned",
+      "impressions": 12
+    },
+    {
+      "placementId": "43711",
+      "placementName": "Нижегородская w // Mediasniper // ноябрь 2026",
+      "source": "Mediasniper",
+      "project": "Work Нижегородская",
+      "scope": "object",
+      "impressions": 11
+    },
+    {
+      "placementId": "43712",
+      "placementName": "Премиум // voxexchange // ноябрь 2026",
+      "source": "VOX (LEVEL_MEDIA)",
+      "project": "Премиальные коллекции",
+      "scope": "brand",
+      "impressions": 11
+    },
+    {
+      "placementId": "43698",
+      "placementName": "Павелецкая сити // Astralab // ноябрь 2026",
+      "source": "Astralab",
+      "project": "Павелецкая Сити",
+      "scope": "object",
+      "impressions": 10
+    },
+    {
+      "placementId": "43718",
+      "placementName": "Мичуринский // Megafon // ноябрь 2026",
+      "source": "Мегафон",
+      "project": "Level Мичуринский",
+      "scope": "object",
+      "impressions": 10
+    },
+    {
+      "placementId": "43634",
+      "placementName": "Павелецкая сити // streamingads // ноябрь 2026",
+      "source": "streamingads",
+      "project": "Павелецкая Сити",
+      "scope": "object",
+      "impressions": 8
+    },
+    {
+      "placementId": "43713",
+      "placementName": "Зонтик регионы // Video yandex // ноябрь 2026",
+      "source": "YandexMI",
+      "project": "Регионы",
+      "scope": "object",
+      "impressions": 7
+    },
+    {
+      "placementId": "20029",
+      "placementName": "Ozon / Level Южнопортовая / Январь 2026",
+      "source": "Ozon",
+      "project": "Level Южнопортовая",
+      "scope": "object",
+      "impressions": 6
+    },
+    {
+      "placementId": "43918",
+      "placementName": "Нижегородская w // Ведомости // ноябрь 2026",
+      "source": "Ведомости",
+      "project": "Work Нижегородская",
+      "scope": "object",
+      "impressions": 6
+    },
+    {
+      "placementId": "34489",
+      "placementName": "Мечникова // Yandex_Go // июнь 2026",
+      "source": "UrbanAds",
+      "project": "Level Мечникова",
+      "scope": "object",
+      "impressions": 5
+    },
+    {
+      "placementId": "43714",
+      "placementName": "Зонтик регионы // Media yandex // ноябрь 2026",
+      "source": "YandexMI",
+      "project": "Регионы",
+      "scope": "object",
+      "impressions": 4
+    },
+    {
+      "placementId": "19487",
+      "placementName": "Level Group / Видео Остатки / Яндекс / Январь 2026",
+      "source": "Yandex",
+      "project": "Остатки",
+      "scope": "brand",
+      "impressions": 3
+    },
+    {
+      "placementId": "19488",
+      "placementName": "Мичуринский / Видео / Яндекс / Январь 2026",
+      "source": "Yandex",
+      "project": "Level Мичуринский",
+      "scope": "object",
+      "impressions": 3
+    },
+    {
+      "placementId": "21209",
+      "placementName": "Level Звенигородская / Баннер / Ozon / Февраль 2026",
+      "source": "Ozon",
+      "project": "Level Звенигородская",
+      "scope": "object",
+      "impressions": 2
+    },
+    {
+      "placementId": "42482",
+      "placementName": "Нижегородская w // market yandex // октябрь 2026",
+      "source": "UrbanAds",
+      "project": "Work Нижегородская",
+      "scope": "object",
+      "impressions": 2
+    },
+    {
+      "placementId": "42515",
+      "placementName": "Южнопортовая регионы // Video yandex // октябрь 2026",
+      "source": "YandexMI",
+      "project": "Регионы",
+      "scope": "object",
+      "impressions": 2
+    },
+    {
+      "placementId": "20942",
+      "placementName": "Sberseller / Level Group Премиум / Февраль 2026",
+      "source": "Sberseller",
+      "project": "Премиальные коллекции",
+      "scope": "brand",
+      "impressions": 1
+    },
+    {
+      "placementId": "21207",
+      "placementName": "Level Group / Баннер / Ozon / Февраль 2026",
+      "source": "Ozon",
+      "project": "Левел Групп",
+      "scope": "brand",
+      "impressions": 1
+    },
+    {
+      "placementId": "21276",
+      "placementName": "Южнопортовая / ПромоСтраницы",
+      "source": "ПромоСтраницы",
+      "project": "Level Южнопортовая",
+      "scope": "object",
+      "impressions": 1
+    },
+    {
+      "placementId": "25489",
+      "placementName": "lg_promopages_msk_article_none_none_ostatki_none_cont",
+      "source": "ПромоСтраницы",
+      "project": "Прочее · lg_promopages_msk_article_none_none_ostatki_none_cont",
+      "scope": "unassigned",
+      "impressions": 1
+    },
+    {
+      "placementId": "28565",
+      "placementName": "UrbanAds (Yandex Go)",
+      "source": "UrbanAds",
+      "project": "Прочее · UrbanAds (Yandex Go)",
+      "scope": "unassigned",
+      "impressions": 1
+    },
+    {
+      "placementId": "33155",
+      "placementName": "Павелецкая Сити // Yandex_Go // июнь 2026",
+      "source": "UrbanAds",
+      "project": "Павелецкая Сити",
+      "scope": "object",
+      "impressions": 1
+    },
+    {
+      "placementId": "33173",
+      "placementName": "Премиум // Yandex_Go // июнь 2026",
+      "source": "UrbanAds",
+      "project": "Премиальные коллекции",
+      "scope": "brand",
+      "impressions": 1
+    },
+    {
+      "placementId": "33534",
+      "placementName": "Мичуринский // Yandex_Go // июнь 2026",
+      "source": "UrbanAds",
+      "project": "Level Мичуринский",
+      "scope": "object",
+      "impressions": 1
+    },
+    {
+      "placementId": "34595",
+      "placementName": "Южнопортовая // Yandex_Go // июнь 2026",
+      "source": "UrbanAds",
+      "project": "Level Южнопортовая",
+      "scope": "object",
+      "impressions": 1
+    },
+    {
+      "placementId": "42092",
+      "placementName": "Воронцовская // Video yandex // октябрь 2026",
+      "source": "YandexMI",
+      "project": "Level Воронцовская",
+      "scope": "object",
+      "impressions": 1
+    },
+    {
+      "placementId": "42094",
+      "placementName": "Войковская // Ozon // октябрь 2026",
+      "source": "Ozon",
+      "project": "Level Войковская",
+      "scope": "object",
+      "impressions": 1
+    },
+    {
+      "placementId": "45818",
+      "placementName": "Южнопортовая // MTS // ноябрь 2026",
+      "source": "МТС",
+      "project": "Level Южнопортовая",
+      "scope": "object",
+      "impressions": 1
+    },
+    {
+      "placementId": "45866",
+      "placementName": "Звенигородская 2 // First data // декабрь 2026",
+      "source": "First Data",
+      "project": "Level Звенигородская",
+      "scope": "object",
+      "impressions": 1
+    }
+  ],
+  "placementAudit": {
+    "activePlacementCount": 158,
+    "auditedImpressions": 17019556,
+    "unmatchedPlacementImpressions": 0,
+    "allImpressionsAssignedToAGroup": true
+  },
+  "peopleEstimate": {
+    "reach": 4820344.333333334,
+    "frequency": 3.5307759826009657,
+    "marketplaceReach": 2130463,
+    "otherOnlyReach": 8069644
+  }
+}
