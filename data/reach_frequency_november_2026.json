@@ -15,7 +15,7 @@
     "impressionsWithDevice": 93172938,
     "reach": 40376716,
     "frequency": 2.3076,
-    "deviceIdCoverage": 1.0
+    "deviceIdCoverage": 1
   },
   "byChannel": [],
   "byProject": [
@@ -255,7 +255,7 @@
       "impressions": 2,
       "impressionsWithDevice": 2,
       "reach": 2,
-      "frequency": 1.0,
+      "frequency": 1,
       "byChannel": [],
       "unclassified": null
     },
@@ -265,7 +265,7 @@
       "impressions": 1,
       "impressionsWithDevice": 1,
       "reach": 1,
-      "frequency": 1.0,
+      "frequency": 1,
       "byChannel": [],
       "unclassified": null
     }
@@ -1819,9 +1819,352 @@
     "allImpressionsAssignedToAGroup": true
   },
   "peopleEstimate": {
-    "reach": 20325466.0,
+    "reach": 20325466,
     "frequency": 4.58404929067801,
     "marketplaceReach": 10299841,
     "otherOnlyReach": 30076875
+  },
+  "byPlatform": [
+    {
+      "platform": "Яндекс (медийка и видео)",
+      "impressions": 34340657,
+      "impressionsWithDevice": 34340657,
+      "reach": 10522857,
+      "frequency": 3.2634,
+      "exclusiveReach": 9898647,
+      "sharedReach": 624210
+    },
+    {
+      "platform": "Ozon",
+      "impressions": 17317172,
+      "impressionsWithDevice": 17317172,
+      "reach": 8799981,
+      "frequency": 1.9679,
+      "exclusiveReach": 8754747,
+      "sharedReach": 45234
+    },
+    {
+      "platform": "Яндекс Go",
+      "impressions": 13568881,
+      "impressionsWithDevice": 13568881,
+      "reach": 4174573,
+      "frequency": 3.2504,
+      "exclusiveReach": 4174508,
+      "sharedReach": 65
+    },
+    {
+      "platform": "Яндекс Маркет",
+      "impressions": 5329456,
+      "impressionsWithDevice": 5329456,
+      "reach": 3902769,
+      "frequency": 1.3656,
+      "exclusiveReach": 3848933,
+      "sharedReach": 53836
+    },
+    {
+      "platform": "МТС",
+      "impressions": 4546466,
+      "impressionsWithDevice": 4546466,
+      "reach": 1870116,
+      "frequency": 2.4311,
+      "exclusiveReach": 1675212,
+      "sharedReach": 194904
+    },
+    {
+      "platform": "StreamingAds",
+      "impressions": 2511142,
+      "impressionsWithDevice": 2511142,
+      "reach": 2237078,
+      "frequency": 1.1225,
+      "exclusiveReach": 2231466,
+      "sharedReach": 5612
+    },
+    {
+      "platform": "First Data",
+      "impressions": 2267773,
+      "impressionsWithDevice": 2267773,
+      "reach": 826401,
+      "frequency": 2.7442,
+      "exclusiveReach": 534064,
+      "sharedReach": 292337
+    },
+    {
+      "platform": "Avito",
+      "impressions": 2139050,
+      "impressionsWithDevice": 2139050,
+      "reach": 1506568,
+      "frequency": 1.4198,
+      "exclusiveReach": 1468981,
+      "sharedReach": 37587
+    },
+    {
+      "platform": "VOX",
+      "impressions": 2029368,
+      "impressionsWithDevice": 2029368,
+      "reach": 1416339,
+      "frequency": 1.4328,
+      "exclusiveReach": 1297962,
+      "sharedReach": 118377
+    },
+    {
+      "platform": "MediaSniper",
+      "impressions": 1642935,
+      "impressionsWithDevice": 1642935,
+      "reach": 1031466,
+      "frequency": 1.5928,
+      "exclusiveReach": 910330,
+      "sharedReach": 121136
+    },
+    {
+      "platform": "q.bid",
+      "impressions": 1173892,
+      "impressionsWithDevice": 1173892,
+      "reach": 1139592,
+      "frequency": 1.0301,
+      "exclusiveReach": 1104277,
+      "sharedReach": 35315
+    },
+    {
+      "platform": "Sportbox",
+      "impressions": 1169344,
+      "impressionsWithDevice": 1169344,
+      "reach": 765066,
+      "frequency": 1.5284,
+      "exclusiveReach": 712251,
+      "sharedReach": 52815
+    },
+    {
+      "platform": "Astralab",
+      "impressions": 1111206,
+      "impressionsWithDevice": 1111206,
+      "reach": 803129,
+      "frequency": 1.3836,
+      "exclusiveReach": 725101,
+      "sharedReach": 78028
+    },
+    {
+      "platform": "Мегафон",
+      "impressions": 1043319,
+      "impressionsWithDevice": 1043319,
+      "reach": 336576,
+      "frequency": 3.0998,
+      "exclusiveReach": 283445,
+      "sharedReach": 53131
+    },
+    {
+      "platform": "Interpool",
+      "impressions": 1004657,
+      "impressionsWithDevice": 1004657,
+      "reach": 664836,
+      "frequency": 1.5111,
+      "exclusiveReach": 575882,
+      "sharedReach": 88954
+    },
+    {
+      "platform": "hh.ru",
+      "impressions": 845131,
+      "impressionsWithDevice": 845131,
+      "reach": 610927,
+      "frequency": 1.3834,
+      "exclusiveReach": 579076,
+      "sharedReach": 31851
+    },
+    {
+      "platform": "Коммерсантъ",
+      "impressions": 308785,
+      "impressionsWithDevice": 308785,
+      "reach": 180970,
+      "frequency": 1.7063,
+      "exclusiveReach": 159968,
+      "sharedReach": 21002
+    },
+    {
+      "platform": "BFM.ru",
+      "impressions": 258530,
+      "impressionsWithDevice": 258530,
+      "reach": 146762,
+      "frequency": 1.7616,
+      "exclusiveReach": 119738,
+      "sharedReach": 27024
+    },
+    {
+      "platform": "Netmonet.co",
+      "impressions": 240241,
+      "impressionsWithDevice": 240241,
+      "reach": 222042,
+      "frequency": 1.082,
+      "exclusiveReach": 217513,
+      "sharedReach": 4529
+    },
+    {
+      "platform": "Матч ТВ",
+      "impressions": 211150,
+      "impressionsWithDevice": 211150,
+      "reach": 187998,
+      "frequency": 1.1232,
+      "exclusiveReach": 180826,
+      "sharedReach": 7172
+    },
+    {
+      "platform": "ПромоСтраницы",
+      "impressions": 65708,
+      "impressionsWithDevice": 65708,
+      "reach": 54575,
+      "frequency": 1.204,
+      "exclusiveReach": 40770,
+      "sharedReach": 13805
+    },
+    {
+      "platform": "CRE",
+      "impressions": 47975,
+      "impressionsWithDevice": 47975,
+      "reach": 36499,
+      "frequency": 1.3144,
+      "exclusiveReach": 34125,
+      "sharedReach": 2374
+    },
+    {
+      "platform": "UrbanAds (не уточнено)",
+      "impressions": 42,
+      "impressionsWithDevice": 42,
+      "reach": 4,
+      "frequency": 10.5,
+      "exclusiveReach": 4,
+      "sharedReach": 0
+    },
+    {
+      "platform": "Дзен",
+      "impressions": 42,
+      "impressionsWithDevice": 42,
+      "reach": 41,
+      "frequency": 1.0244,
+      "exclusiveReach": 38,
+      "sharedReach": 3
+    },
+    {
+      "platform": "Ведомости",
+      "impressions": 10,
+      "impressionsWithDevice": 10,
+      "reach": 9,
+      "frequency": 1.1111,
+      "exclusiveReach": 9,
+      "sharedReach": 0
+    },
+    {
+      "platform": "Sberseller",
+      "impressions": 3,
+      "impressionsWithDevice": 3,
+      "reach": 3,
+      "frequency": 1,
+      "exclusiveReach": 3,
+      "sharedReach": 0
+    },
+    {
+      "platform": "Segmento",
+      "impressions": 2,
+      "impressionsWithDevice": 2,
+      "reach": 2,
+      "frequency": 1,
+      "exclusiveReach": 2,
+      "sharedReach": 0
+    },
+    {
+      "platform": "OneTarget",
+      "impressions": 1,
+      "impressionsWithDevice": 1,
+      "reach": 1,
+      "frequency": 1,
+      "exclusiveReach": 1,
+      "sharedReach": 0
+    }
+  ],
+  "platformAudit": {
+    "platformCount": 28,
+    "placements": 185,
+    "sharedReach": 848837,
+    "exclusiveReach": 39527879,
+    "frequencyDistribution": [
+      {
+        "label": "1",
+        "reach": 28537151
+      },
+      {
+        "label": "2",
+        "reach": 3719986
+      },
+      {
+        "label": "3",
+        "reach": 2520613
+      },
+      {
+        "label": "4",
+        "reach": 1366066
+      },
+      {
+        "label": "5",
+        "reach": 924892
+      },
+      {
+        "label": "6",
+        "reach": 682724
+      },
+      {
+        "label": "7+",
+        "reach": 2625284
+      }
+    ],
+    "topPlatformOverlaps": [
+      {
+        "a": "Яндекс (медийка и видео)",
+        "b": "Ozon",
+        "reach": 28609
+      },
+      {
+        "a": "Яндекс (медийка и видео)",
+        "b": "Яндекс Go",
+        "reach": 1
+      },
+      {
+        "a": "Яндекс (медийка и видео)",
+        "b": "Яндекс Маркет",
+        "reach": 36307
+      },
+      {
+        "a": "Яндекс (медийка и видео)",
+        "b": "МТС",
+        "reach": 71900
+      },
+      {
+        "a": "Ozon",
+        "b": "Яндекс Go",
+        "reach": 1
+      },
+      {
+        "a": "Ozon",
+        "b": "Яндекс Маркет",
+        "reach": 9445
+      },
+      {
+        "a": "Ozon",
+        "b": "МТС",
+        "reach": 2678
+      },
+      {
+        "a": "Яндекс Go",
+        "b": "Яндекс Маркет",
+        "reach": 65
+      },
+      {
+        "a": "Яндекс Go",
+        "b": "МТС",
+        "reach": 0
+      },
+      {
+        "a": "Яндекс Маркет",
+        "b": "МТС",
+        "reach": 3253
+      }
+    ],
+    "method": "Exact deduplication of Target Ads Device IDs, grouped by source and placement names; same November dataset as existing report"
   }
 }
