@@ -20,6 +20,8 @@
     .object-tools{display:flex;gap:10px;align-items:center}.search{width:min(340px,100%);padding:11px 14px;border:1px solid var(--line);border-radius:14px;background:#fff;font:inherit;font-size:11px;outline:none}.object-list{display:grid;gap:10px}.object{display:grid;grid-template-columns:minmax(220px,1.7fr) repeat(3,minmax(110px,.7fr));gap:10px;align-items:center;padding:17px 18px;border:1px solid var(--line);border-radius:20px;background:#fff}.object-name{font-size:13px;font-weight:800}.object-kpi{text-align:right}.object-kpi span{display:block;color:var(--muted);font-size:8px;font-weight:800;text-transform:uppercase;letter-spacing:.05em}.object-kpi strong{display:block;margin-top:4px;font-size:13px}.scope-note{margin-top:16px;color:var(--muted);font-size:9px;line-height:1.55}.status{margin-top:28px;padding:14px 16px;border-radius:16px;background:rgba(47,125,90,.07);color:var(--green);font-size:10px;font-weight:700}.status.error{background:rgba(207,9,16,.06);color:var(--red)}.muted{color:var(--muted)}.placement-section summary{cursor:pointer;font-size:18px;font-weight:800}.placement-list{display:grid;gap:8px;margin-top:18px}.placement-row{display:grid;grid-template-columns:minmax(220px,2fr) minmax(110px,.8fr) minmax(150px,1fr) minmax(100px,.7fr);gap:12px;padding:12px 14px;border-bottom:1px solid var(--line);font-size:10px;line-height:1.5}.placement-row strong{text-align:right}.placement-row span{overflow-wrap:anywhere}
     @media(max-width:900px){.summary{grid-template-columns:repeat(2,1fr)}.section-head{align-items:flex-start;flex-direction:column}.section-note{text-align:left}.object-tools{width:100%}.search{width:100%}.object{grid-template-columns:1fr 90px 90px}.object-kpi.impressions{display:none}.nav{display:none}}
     @media(max-width:620px){.topbar-inner{padding:0 12px}.page{padding:34px 12px 60px}.summary{grid-template-columns:1fr 1fr}.metric{padding:17px}.section{padding:18px 12px;border-radius:24px}.object{grid-template-columns:1fr 72px}.object-kpi.frequency,.object-kpi.impressions{display:none}.section h2{font-size:23px}.placement-row{grid-template-columns:1fr auto}.placement-row span:nth-child(2),.placement-row span:nth-child(3){display:none}}
+    /* November platform detail: all metrics stay visible on small screens. */
+    #platformSection[hidden]{display:none!important}.platform-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:12px 0 20px}.platform-stat{padding:14px 12px;border:1px solid var(--line);border-radius:14px;background:var(--soft)}.platform-stat span{display:block;color:var(--muted);font-size:10px;line-height:1.35;font-weight:700}.platform-stat strong{display:block;margin-top:8px;font-size:clamp(18px,2.4vw,27px);font-weight:800}.platform-sort{padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font:inherit;font-size:11px}.platform-table-wrap{overflow-x:auto}.platform-table{width:100%;border-collapse:collapse;min-width:685px;font-size:11px}.platform-table th,.platform-table td{padding:13px 10px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.platform-table th{color:var(--muted);font-size:9px;font-weight:800;vertical-align:bottom}.platform-table th:first-child,.platform-table td:first-child{text-align:left;white-space:normal;min-width:155px}.platform-table td:first-child{font-weight:700}.platform-low{color:var(--muted)}.platform-good{color:var(--green);font-weight:800}.platform-method{margin-bottom:14px}.platform-hist{margin:12px 0 18px;display:grid;gap:7px}.platform-hist-row{display:grid;grid-template-columns:35px minmax(0,1fr) minmax(95px,auto);gap:8px;align-items:center;font-size:10px}.platform-hist-track{height:9px;border-radius:20px;overflow:hidden;background:var(--line)}.platform-hist-bar{height:100%;background:var(--bronze);border-radius:20px}.platform-hist-row strong{text-align:right}.platform-hist-row:last-child .platform-hist-bar{background:var(--green)}@media(max-width:620px){.platform-summary{grid-template-columns:repeat(2,minmax(0,1fr))}}
   </style>
   <link rel="stylesheet" href="powerbi.css?v=1" />
   <link rel="stylesheet" href="hub-nav.css?v=1" />
@@ -52,6 +54,19 @@
       <div class="section-head"><div><h2>Проекты Level Group</h2><div class="scope-note">ЖК, Work Нижегородская, Регионы, Остатки, Левел Групп и Премиальные коллекции — каждый со своим дедуплицированным Total.</div></div><div class="object-tools"><input class="search" id="projectSearch" type="search" placeholder="Найти проект или кампанию" /></div></div>
       <div class="object-list" id="objects"></div>
     </section>
+    <section class="section" id="platformSection" hidden>
+      <div class="section-head"><div><h2 id="platformTitle">Площадки</h2><div class="scope-note">Показы, дедуплицированный охват Device ID и частота на каждой площадке.</div></div><label class="section-note">Сортировка <select id="platformSort" class="platform-sort"><option value="impressions">По показам</option><option value="reach">По охвату</option><option value="frequency">По частоте</option><option value="exclusiveReach">По эксклюзивному охвату</option></select></label></div>
+      <div class="platform-summary" aria-label="Диагностика частоты">
+        <div class="platform-stat"><span>ID только на одной площадке</span><strong id="platformExclusive">—</strong></div>
+        <div class="platform-stat"><span>ID на двух и более площадках</span><strong id="platformShared">—</strong></div>
+        <div class="platform-stat"><span>ID с 5+ показами</span><strong id="platformFive">—</strong></div>
+        <div class="platform-stat"><span>ID с 7+ показами</span><strong id="platformSeven">—</strong></div>
+      </div>
+      <div class="scope-note"><b>Распределение частоты по всей кампании</b> (один ID учитывается один раз).</div>
+      <div class="platform-hist" id="platformHistogram" aria-label="Доли Device ID по числу показов"></div>
+      <div class="platform-table-wrap"><table class="platform-table"><thead><tr><th>Площадка</th><th>Показы</th><th>Доля показов</th><th>Device ID</th><th>Частота</th><th>Только здесь, % охвата</th></tr></thead><tbody id="platformRows"></tbody></table></div>
+      <div class="scope-note platform-method">Охваты площадок нельзя складывать: один Device ID может встретиться на нескольких. UrbanAds разделён на Яндекс Go и Яндекс Маркет по названиям размещений; медийка и видео Яндекса объединены. Частота относится к Device ID, не людям. Низкое пересечение ID не исключает пересечение реальных людей.</div>
+    </section>
     <section class="section" id="otherSection" hidden>
       <div class="section-head"><div><h2>Другие кампании и размещения</h2><div class="scope-note">Нераспознанные и служебные названия тоже включены в общий Total. Их охват не следует суммировать с охватом проектов.</div></div></div>
       <div class="object-list" id="otherObjects"></div>
@@ -80,6 +95,22 @@
   let otherRows=[];
   let placementRows=[];
   let activePeriod='december';
+  let platformRows=[], platformTotal={}, platformAudit={};
+  function renderPlatforms(){
+    const ordering=document.getElementById('platformSort').value;
+    const total=platformTotal.impressions||0, reach=platformTotal.reach||0;
+    const share=(a,b)=>b?pct(a/b):'—';
+    const rows=[...platformRows].sort((a,b)=>(b[ordering]??-1)-(a[ordering]??-1)||String(a.platform).localeCompare(String(b.platform),'ru'));
+    document.getElementById('platformRows').innerHTML=rows.map(r=>`<tr><td>${esc(r.platform)}</td><td>${fmt.format(r.impressions)}</td><td>${share(r.impressions,total)}</td><td>${fmt.format(r.reach)}</td><td class="${r.frequency>=5?'platform-good':'platform-low'}">${freq(r.frequency)}</td><td>${share(r.exclusiveReach,r.reach)}</td></tr>`).join('');
+    const hist=platformAudit.frequencyDistribution||[];
+    const n=(label)=>hist.find(r=>r.label===label)?.reach||0;
+    document.getElementById('platformExclusive').textContent=share(platformAudit.exclusiveReach||0,reach);
+    document.getElementById('platformShared').textContent=share(platformAudit.sharedReach||0,reach);
+    document.getElementById('platformFive').textContent=share(n('5')+n('6')+n('7+'),reach);
+    document.getElementById('platformSeven').textContent=share(n('7+'),reach);
+    document.getElementById('platformHistogram').innerHTML=hist.map(r=>`<div class="platform-hist-row"><span>${esc(r.label)}</span><div class="platform-hist-track"><div class="platform-hist-bar" style="width:${reach?Math.min(100,100*r.reach/reach):0}%"></div></div><strong>${share(r.reach,reach)} · ${fmt.format(r.reach)}</strong></div>`).join('');
+  }
+
   function objectCard(row){return `<div class="object" data-name="${esc(row.project).toLowerCase()}"><div class="object-name">${esc(row.project)}</div><div class="object-kpi"><span>Reach Total</span><strong>${fmt.format(row.reach||0)}</strong></div><div class="object-kpi frequency"><span>Frequency</span><strong>${freq(row.frequency)}</strong></div><div class="object-kpi impressions"><span>Показы</span><strong>${fmt.format(row.impressions||0)}</strong></div></div>`}
   function placementCard(row){return `<div class="placement-row"><span>${esc(row.placementName)}</span><span>${esc(row.source||'—')}</span><span>${esc(row.project)}</span><strong>${fmt.format(row.impressions||0)}</strong></div>`}
   function renderObjects(filter=''){
@@ -91,6 +122,7 @@
   }
   async function load(periodKey=activePeriod){
     activePeriod=periodKey;
+    document.getElementById('platformSection').hidden=true;
     document.getElementById('peopleUnavailable').hidden=true;
     for (const id of ['peopleReach','peopleFrequency','marketplaceReach','otherOnlyReach']) {
       document.getElementById(id).textContent='—';
@@ -115,6 +147,12 @@
       objectRows=(data.byProject||[]).filter(r=>r.scope==='object'||r.scope==='brand');
       otherRows=(data.byProject||[]).filter(r=>r.scope!=='object'&&r.scope!=='brand');
       placementRows=data.byPlacement||[];
+      platformRows=['november','december'].includes(periodKey)?(data.byPlatform||[]):[];
+      document.getElementById('platformTitle').textContent=`Площадки · ${PERIODS[periodKey].label}`;
+      platformTotal=total;
+      platformAudit=data.platformAudit||{};
+      document.getElementById('platformSection').hidden=!platformRows.length;
+      if(platformRows.length)renderPlatforms();
       document.getElementById('otherSection').hidden=!otherRows.length;
       document.getElementById('placementSection').hidden=!placementRows.length;
       document.getElementById('placementNote').textContent=placementRows.length?`${placementRows.length} размещений с показами за выбранный период. Для каждого показаны источник, группа и число показов; все они учтены в Total.`:'';
@@ -124,6 +162,7 @@
   }
   document.getElementById('projectSearch').addEventListener('input',e=>renderObjects(e.target.value));
   document.querySelectorAll('[data-period]').forEach(button=>button.addEventListener('click',()=>load(button.dataset.period)));
+  document.getElementById('platformSort').addEventListener('change',renderPlatforms);
   load();
 </script>
 </body>
