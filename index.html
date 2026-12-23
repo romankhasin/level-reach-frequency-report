@@ -55,7 +55,7 @@
       <div class="object-list" id="objects"></div>
     </section>
     <section class="section" id="platformSection" hidden>
-      <div class="section-head"><div><h2 id="platformTitle">Площадки</h2><div class="scope-note">Показы, дедуплицированный охват Device ID и частота на каждой площадке.</div></div><label class="section-note">Сортировка <select id="platformSort" class="platform-sort"><option value="impressions">По показам</option><option value="reach">По охвату</option><option value="frequency">По частоте</option><option value="exclusiveReach">По эксклюзивному охвату</option></select></label></div>
+      <div class="section-head"><div><h2 id="platformTitle">Площадки</h2><div class="scope-note">Показы, дедуплицированный охват Device ID и частота на каждой площадке.</div></div><label class="section-note">Сортировка <select id="platformSort" class="platform-sort"><option value="impressions">По показам</option><option value="reach">По охвату</option><option value="frequency">По частоте</option><option value="overlapShare">По пересечению, %</option></select></label></div>
       <div class="platform-summary" aria-label="Диагностика частоты">
         <div class="platform-stat"><span>ID только на одной площадке</span><strong id="platformExclusive">—</strong></div>
         <div class="platform-stat"><span>ID на двух и более площадках</span><strong id="platformShared">—</strong></div>
@@ -64,8 +64,8 @@
       </div>
       <div class="scope-note"><b>Распределение частоты по всей кампании</b> (один ID учитывается один раз).</div>
       <div class="platform-hist" id="platformHistogram" aria-label="Доли Device ID по числу показов"></div>
-      <div class="platform-table-wrap"><table class="platform-table"><thead><tr><th>Площадка</th><th>Показы</th><th>Доля показов</th><th>Device ID</th><th>Частота</th><th>Только здесь, % охвата</th></tr></thead><tbody id="platformRows"></tbody></table></div>
-      <div class="scope-note platform-method">Охваты площадок нельзя складывать: один Device ID может встретиться на нескольких. UrbanAds разделён на Яндекс Go и Яндекс Маркет по названиям размещений; медийка и видео Яндекса объединены. Частота относится к Device ID, не людям. Низкое пересечение ID не исключает пересечение реальных людей.</div>
+      <div class="platform-table-wrap"><table class="platform-table"><thead><tr><th>Площадка</th><th>Показы</th><th>Доля показов</th><th>Device ID</th><th>Частота</th><th>Пересечение с другими, %</th></tr></thead><tbody id="platformRows"></tbody></table></div>
+      <div class="scope-note platform-method">Пересечение с другими — доля Device ID данной площадки, которые также встречались хотя бы на одной другой. Охваты площадок нельзя складывать. UrbanAds разделён на Яндекс Go и Яндекс Маркет по названиям размещений; медийка и видео Яндекса объединены. Частота относится к Device ID, не людям. Низкое пересечение ID не исключает пересечение реальных людей.</div>
     </section>
     <section class="section" id="otherSection" hidden>
       <div class="section-head"><div><h2>Другие кампании и размещения</h2><div class="scope-note">Нераспознанные и служебные названия тоже включены в общий Total. Их охват не следует суммировать с охватом проектов.</div></div></div>
@@ -100,8 +100,9 @@
     const ordering=document.getElementById('platformSort').value;
     const total=platformTotal.impressions||0, reach=platformTotal.reach||0;
     const share=(a,b)=>b?pct(a/b):'—';
-    const rows=[...platformRows].sort((a,b)=>(b[ordering]??-1)-(a[ordering]??-1)||String(a.platform).localeCompare(String(b.platform),'ru'));
-    document.getElementById('platformRows').innerHTML=rows.map(r=>`<tr><td>${esc(r.platform)}</td><td>${fmt.format(r.impressions)}</td><td>${share(r.impressions,total)}</td><td>${fmt.format(r.reach)}</td><td class="${r.frequency>=5?'platform-good':'platform-low'}">${freq(r.frequency)}</td><td>${share(r.exclusiveReach,r.reach)}</td></tr>`).join('');
+    const sortValue=r=>ordering==='overlapShare'?(r.reach?r.sharedReach/r.reach:-1):(r[ordering]??-1);
+    const rows=[...platformRows].sort((a,b)=>sortValue(b)-sortValue(a)||String(a.platform).localeCompare(String(b.platform),'ru'));
+    document.getElementById('platformRows').innerHTML=rows.map(r=>`<tr><td>${esc(r.platform)}</td><td>${fmt.format(r.impressions)}</td><td>${share(r.impressions,total)}</td><td>${fmt.format(r.reach)}</td><td class="${r.frequency>=5?'platform-good':'platform-low'}">${freq(r.frequency)}</td><td>${share(r.sharedReach,r.reach)}</td></tr>`).join('');
     const hist=platformAudit.frequencyDistribution||[];
     const n=(label)=>hist.find(r=>r.label===label)?.reach||0;
     document.getElementById('platformExclusive').textContent=share(platformAudit.exclusiveReach||0,reach);
